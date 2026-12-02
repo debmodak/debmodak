@@ -1,14 +1,8 @@
-<h1 align="center">Hi 👋, I'm Debashis Modak</h1>
+Hi 👋, I'm Debashis Modak
 
-<h3 align="center">
-Python Developer | AI/ML & GenAI Enthusiast | FastAPI | Full-Stack Development
-</h3>
+<h3 align="center"> Python Developer | AI/ML & GenAI Enthusiast | FastAPI | Full-Stack Development </h3>
 
-<p align="center">
-  <a href="https://github.com/2662Debashis008">
-    <img src="https://komarev.com/ghpvc/?username=2662Debashis008&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </a>
-</p>
+<p align="center">   <a href="https://github.com/debmodak">     <img src="https://komarev.com/ghpvc/?username=debmodak&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />   </a> </p>
 
 ---
 
@@ -54,67 +48,49 @@ Python, Artificial Intelligence, Generative AI, and modern web technologies.
 
 ---
 
-## 🚀 Featured Projects
+🚀 Featured Projects
 
-### 🧠 AI Knowledge Assistant
+🧠 AI Knowledge Assistant
 
 AI-powered knowledge assistant built with modern AI and backend technologies.
 
-**Tech:** Python · FastAPI · Next.js · ChromaDB · Ollama · RAG
+Tech: Python · FastAPI · Next.js · ChromaDB · Ollama · RAG
 
-🔗 [View Project](https://github.com/2662Debashis008/ai-knowledge-assistant)
+🔗 View Project
 
----
-
-### 🩺 Medical Document Review System
+🩺 Medical Document Review System
 
 An AI-assisted system for extracting and reviewing structured information from medical documents using OCR and LLM-based processing.
 
-**Tech:** Python · FastAPI · OCR · LLM · SQLite · SQLAlchemy
+Tech: Python · FastAPI · OCR · LLM · SQLite · SQLAlchemy
 
----
-
-### ✈️ Airline Management System
+✈️ Airline Management System
 
 Desktop-based airline reservation and management system with flight booking and customer management functionality.
 
-**Tech:** Java · Java Swing · MySQL
+Tech: Java · Java Swing · MySQL
 
-🔗 [View Project](https://github.com/2662Debashis008/Airline-Management-System-Java-SQL)
+🔗 View Project
 
----
-
-### 🛒 E-Commerce Web Application
+🛒 E-Commerce Web Application
 
 A modern e-commerce web application built to explore frontend development and React-based application architecture.
 
-**Tech:** React · JavaScript · HTML · CSS
+Tech: React · JavaScript · HTML · CSS
 
-🔗 [View Project](https://github.com/2662Debashis008/E-CommerceWeb-React-JS)
+🔗 View Project
 
----
+📊 GitHub Activity
 
-## 📊 GitHub Activity
+<p align="center">   <img src="https://github-readme-stats.vercel.app/api?username=debmodak&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />   <img src="https://github-readme-streak-stats.herokuapp.com/?user=debmodak&theme=tokyonight&hide_border=true" alt="GitHub Streak" /> </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=2662Debashis008&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=2662Debashis008&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🤝 Let's Connect
+🤝 Let's Connect
 
 <p align="left">
-  <a href="https://github.com/2662Debashis008">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/debmodak">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <!-- Add LinkedIn -->
-  <!-- Add Portfolio -->
-  <!-- Add Email -->
 </p>
-
----
 
 <p align="center">
   <i>Building. Learning. Improving. 🚀</i>
